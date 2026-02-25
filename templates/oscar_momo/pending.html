@@ -1,0 +1,11 @@
+
+{% extends "base.html" %}
+{% block content %}
+<div style="text-align:center; margin-top:50px;">
+    <h2>Payment Pending</h2>
+    <p>Please approve the transaction on your phone. This page refreshes automatically.</p>
+</div>
+<script>
+setTimeout(function(){ window.location.reload(); }, 5000);
+</script>
+{% endblock %}

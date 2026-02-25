@@ -1,0 +1,26 @@
+
+
+<!--demo/base.html-->
+
+{% load django_simple_bulma %}
+{% load static %}
+{% bulma%}
+<html>
+<body>
+    {% block heading %}
+        <!--Bulma-->
+        <link rel="stylesheet" href="{% static 'css/bulma.min.css' %}">
+    
+        <!-- Font Awesome -->
+        <link rel="stylesheet" href="{% static 'fontawesome/css/all.min.css' %}">
+    
+        <h1 class="title is-1 has-text-centered has-text-primary has-text-weight-bold">Luggya Electronics</h1>
+        
+        
+    {% endblock heading %}
+    
+    {% block content %}
+    {% endblock content %}
+<script src="{% static 'demo/modal.js' %}"></script>
+</body>
+</html>
